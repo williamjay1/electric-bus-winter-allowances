@@ -1,0 +1,6 @@
+city,usable_lo,usable_median,usable_hi,different_score_lo,different_score_median,different_score_hi,reverse_lo,reverse_median,reverse_hi,lost_lo,lost_median,lost_hi
+Hamburg,57,57,57,35,41,46,12,17,22,8,12,17
+Goettingen,13,15,15,11,13,15,1,5,7,1,5,7
+Zurich,2,2,2,2,2,2,0,0,2,0,0,2
+Tampere,3,3,3,3,3,3,0,2,2,0,2,2
+all,75,77,77,53,59,64.025,17,23,29,13,19,24

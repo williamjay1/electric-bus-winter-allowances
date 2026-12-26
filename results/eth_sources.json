@@ -1,0 +1,20 @@
+[
+  {
+    "name": "README.txt",
+    "size": 15754,
+    "md5": "bf852195f7d880ffdcf5ee531a4d7c86",
+    "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/e6220b28-da03-4fb8-9c2a-aac22a41179f/content"
+  },
+  {
+    "name": "metaData.csv",
+    "size": 272886,
+    "md5": "7dd57860fb937d6dadf6facdd3e2d996",
+    "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/f95b9568-647e-400d-8d57-0e737a9eca7c/content"
+  },
+  {
+    "name": "ZTBus_compressed.zip",
+    "size": 2006877986,
+    "md5": "65e265fd282e63b512369ff86fa9cd40",
+    "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/e87328e5-6133-4f2f-9074-df8d4fa1de61/content"
+  }
+]

@@ -1,0 +1,17 @@
+mode,step,decisions,buses,opposite,opposite_buses,unique_K,fixed_rank,boundary,opposite_mean_diffs
+grid_strict,ALL,55,20,15,5,29,11,0,8
+grid_strict,0.01,9,3,9,3,0,0,0,3
+grid_strict,0.4,7,3,5,1,2,0,0,5
+grid_strict,0.5,39,14,1,1,27,11,0,0
+grid_equal,ALL,55,20,14,4,40,1,0,8
+grid_equal,0.01,9,3,9,3,0,0,0,3
+grid_equal,0.4,7,3,5,1,2,0,0,5
+grid_equal,0.5,39,14,0,0,38,1,0,0
+observed_values,ALL,55,20,8,4,41,6,0,6
+observed_values,0.01,9,3,3,3,1,5,0,1
+observed_values,0.4,7,3,5,1,2,0,0,5
+observed_values,0.5,39,14,0,0,38,1,0,0
+same_support,ALL,55,20,5,2,42,8,0,5
+same_support,0.01,9,3,1,1,1,7,0,1
+same_support,0.4,7,3,4,1,2,1,0,4
+same_support,0.5,39,14,0,0,39,0,0,0

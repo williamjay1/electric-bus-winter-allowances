@@ -1,0 +1,6 @@
+city,reverse_lo,reverse_median,reverse_hi,hidden_lo,hidden_median,hidden_hi
+Hamburg,16,17,17,830,837,838
+Goettingen,5,5,5,64,66,67
+Zurich,0,1,1,37,39,39
+Tampere,2,2,2,367,367,386
+all,23,25,25,1302.975,1310,1329

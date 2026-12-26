@@ -1,0 +1,9 @@
+city,rule,blocks,observations,hits,mixed,max_abs_error
+Hamburg,qa,298,10651,1003,212,2.220446e-16
+Hamburg,qc,298,10651,838,189,2.220446e-16
+Goettingen,qa,27,892,142,15,2.220446e-16
+Goettingen,qc,27,892,69,11,1.110223e-16
+Zurich,qa,8,236,131,7,4.4408921e-16
+Zurich,qc,8,236,39,8,4.4408921e-16
+Tampere,qa,6,1562,793,6,2.220446e-16
+Tampere,qc,6,1562,591,6,4.4408921e-16

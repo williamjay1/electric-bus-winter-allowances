@@ -1,0 +1,6 @@
+case,vehicles,months,km,quarters,C_better_segments,reversals
+original,54,98,203745,50215,54,34
+fixed_coverage_0,53,95,201176.6,49560,53,33
+fixed_coverage_0.25,53,95,201176.6,49560,53,33
+fixed_coverage_0.5,35,58,142158.4,35075,35,21
+history_roster_sign_only,54,98,203745,50215,54,33

@@ -1,0 +1,19 @@
+{
+  "title": "Electric Bus Fleet Winter Energy Allowance Selection Using Monthly Reports",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Zhang, Junjie",
+      "affiliation": "Shanghai International Studies University",
+      "orcid": "0009-0004-8821-4018"
+    }
+  ],
+  "description": "<p>Replication code and derived data for comparing winter energy allowances in electric bus fleets. The package contains 339 monthly reports from 77 buses in Hamburg, Göttingen, Zurich and Tampere. It reconstructs 262 chronological decisions at each of five shortfall penalties, evaluates which choices can be recovered from aggregate counts, and compares allocations at matched total allowance in Hamburg.</p><p>Run the checks and generate the figures using the instructions in README.md. Sources.md identifies the inputs needed for additional reconstruction. Synthetic examples are labeled separately.</p>",
+  "keywords": [
+    "electric buses",
+    "winter operations",
+    "monthly reporting",
+    "energy allowances",
+    "fleet management"
+  ]
+}

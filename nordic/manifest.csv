@@ -1,0 +1,3 @@
+variable,title,identifier,url,filename,bytes,sha256,verified
+distance,Ebus distance data,urn:nbn:fi:att:c56b50a4-0d45-4642-8579-19c8a4364c5c,https://metax.fairdata.fi/v3/datasets/199dff1c-389d-4069-a55d-c2d9e2379a2d,ebus_distance_hourly_2017-11-02_2021-02-17.csv,4904467,2618159ae019c4f3c9dfc221ea0f42f089f6b78e49c354cf1bccfc1f769f3173,True
+energy,Ebus electricity consumption data from city of Tampere,urn:nbn:fi:att:aab0e179-8b52-456c-8e4e-5bdc5e1fe728,https://metax.fairdata.fi/v3/datasets/cbea812a-9093-44c6-8cc9-041770b41c7d,ebus_energy_hourly_2017-11-02_2021-02-17.csv,2019512,cff662672b2df3af27badfb0dd592531cbd47d8b37bd549d331be612d69e778d,True

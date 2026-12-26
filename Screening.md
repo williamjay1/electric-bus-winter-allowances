@@ -1,0 +1,19 @@
+# Source Eligibility And Overlap
+
+A targeted search of European public fleet records in December 2026 covered DataCite and Zenodo records, OSF, transport and university repositories, public data portals, published article links and public information requests. Search terms combined electric bus, battery bus, eCitaro, trolleybus and bus fleet with state of charge, consumption, energy, telemetry, trip, temperature and winter. National portals were also searched in local languages. This was an availability search and does not establish that every eligible fleet in Europe was found.
+
+## Included Sources
+
+The short interval analysis requires observed SOC or consumption with an identifiable unit, individual vehicle identifiers, nonoverlapping periods within a vehicle, weather at a known place and time, and chronological calibration and evaluation records. Eligibility requires 30 prior cold scores and at least one later cold score. The four short interval sources and access instructions are in Sources.md. For Hamburg the original hardware restrictions applied only to the heating case. All 101 source files were screened, with file 3110 removed after checking the exact matches with 2110. The associated [earlier public workflow](https://doi.org/10.5281/zenodo.25575283) segments the same Hamburg source by 20 km, with a different endpoint and evaluation design. Its records do not supply additional vehicles here.
+
+[Tampere thesis](https://trepo.tuni.fi/bitstream/handle/10024/117215/ChernykhAleksandr.pdf?sequence=2) Tables 1 to 3 support the unit interpretation for vehicle 256, whose input nodes lack explicit units. Mileage sums agreed on eight checked days in August 2018. Electricity agreed on four days. The original readings for this vehicle are used only in the extended analysis. The four vehicle results do not rely on an adjustment to the incomplete fields.
+
+The two monthly sources have mileage and energy intensity or its components. These records cannot identify the charge used on a trip. In Poland the daily BEV fields for fuel and heating are placeholders. The analysis used the separate monthly energy table. In Hungary monthly weather at the Budapest station was matched to the suburban operating area. Records from related projects, earlier versions and reanalyses were treated as overlapping when their raw source was the same. No closed data were requested.
+
+## Examples Excluded From The Short Interval Comparison
+
+* The [GZM paper](https://doi.org/10.1038/s41598-026-83806-7) and the [anonymized archive](https://doi.org/10.5281/zenodo.24560067) concern the same regional material. These 28 vehicles contribute only once, to the monthly analysis. The Hungarian buses likewise appear only at monthly resolution.
+* A [Warsaw study](https://doi.org/10.3390/en18133281) describes measurements without an openly retrievable vehicle file. [Norwegian operations](https://doi.org/10.1016/j.trd.2021.102804) provide published trip analysis. The search did not identify accessible records that would permit the vehicle and temperature screen.
+* The [German STAPL portal](https://data.gov.de/suche/daten/stapl-daten-april-2024) lists relevant signals. Persistent vehicle identities and two cold periods could not be verified in the inspected records.
+* The [Real EV dataset](https://data.mendeley.com/datasets/j9ky68gnd3/3) reports battery health and mileage in the inspected files. A dated operating SOC or energy series is needed. The [JRC heavy vehicle material](https://data.europa.eu/api/hub/search/datasets/5275cad8-7131-4377-9ed6-0a93d62fcd8c) indicates simulations.
+* Charging sessions alone cannot identify demand over an observed duty. Infrastructure data, annual summaries and vehicle timetables were also outside the two designs. Inaccessible or undocumented records remain unknown. They do not imply absence of cold operations.

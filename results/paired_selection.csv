@@ -1,0 +1,8 @@
+sample,vehicles,records,months,different,reverse,lost,gained,both_5pct
+all,77,13341,339,57,23,19,4,21
+different,57,9734,242,57,23,19,4,21
+n50,72,13198,330,52,22,18,4,20
+two_months,74,13221,336,55,22,18,4,20
+no_hamburg,20,2690,41,19,7,7,0,7
+electric4,4,600,21,4,4,4,0,3
+no_electric4,73,12741,318,53,19,15,4,18
